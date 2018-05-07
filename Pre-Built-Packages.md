@@ -36,7 +36,7 @@ To get a unique package ID, we use the combination of the OTP version and a comp
 4. Hash this to create the compound hash for the OTP build (the `<HASH>` component)
 5. Use this hash
    1. When getting a package, use it to build the URL
-   2. When building from source, place the file list and compound hash in the files `GRISP_PACKAGE_FILES` and `GRISP_PACKAGE_HASH` respectively in the built OTP install directory
+   2. When building from source, place the file list and compound hash in the files `GRISP_PACKAGE_FILES` and `GRISP_PACKAGE_CHECKSUM` respectively in the built OTP install directory
 
 ## Using Packages
 
